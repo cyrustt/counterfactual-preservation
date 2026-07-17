@@ -2,7 +2,7 @@
 
 A quantitative research toolkit for reducing the number of named features used to retrieve a counterfactual explanation while controlling degradation relative to the true full-space counterfactual.
 
-Research collaboration: **Cyrus Tsui and Pei — Duke University**.
+Research collaboration at Duke University: **Cyrus Tsui and Pei**.
 
 ## Research question
 
@@ -30,10 +30,10 @@ The preservation objective is not monotone in the retained feature set: removing
 
 The toolkit compares:
 
-- **EXACT** — exhaustive ground truth for low-dimensional datasets
-- **BEAM** — backward beam descent for larger search spaces
-- **greedy** — beam width one, used as an ablation
-- **mRMR** — a redundancy-aware feature-selection baseline
+- **EXACT:** Exhaustive ground truth for low-dimensional datasets
+- **BEAM:** Backward beam descent for larger search spaces
+- **greedy:** Beam width one, used as an ablation
+- **mRMR:** A redundancy-aware feature-selection baseline
 
 ## Validation snapshot
 
