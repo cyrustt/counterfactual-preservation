@@ -1,0 +1,191 @@
+dataset,agg,ell,method,size,rho,runtime_s,size_gap_vs_exact,rho_gap_vs_exact,subset
+loan,max,1.0,EXACT,7,1.0,0.047222624998539686,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.0,BEAM k=4,7,1.0,0.012004457879811525,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.0,greedy,7,1.0,0.004313125042244792,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.0,mrmr,8,1.0,0.23747154115699232,1.0,0.0,income;debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,max,1.05,EXACT,7,1.0,0.04831049987114966,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.05,BEAM k=4,7,1.0,0.012091832933947444,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.05,greedy,7,1.0,0.0035844158846884966,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.05,mrmr,8,1.0,0.008596333907917142,1.0,0.0,income;debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,max,1.1,EXACT,7,1.0,0.04810804082080722,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.1,BEAM k=4,7,1.0,0.011217791121453047,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.1,greedy,7,1.0,0.003907584119588137,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.1,mrmr,8,1.0,0.008297375170513988,1.0,0.0,income;debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,max,1.3,EXACT,6,1.208399850437316,0.04294079216197133,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.3,BEAM k=4,6,1.208399850437316,0.011735833017155528,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.3,greedy,6,1.208399850437316,0.004084167070686817,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.3,mrmr,7,1.208399850437316,0.0071855830028653145,1.0,0.0,debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,max,1.5,EXACT,6,1.208399850437316,0.04325233306735754,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.5,BEAM k=4,6,1.208399850437316,0.013059333199635148,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.5,greedy,6,1.208399850437316,0.00396754196844995,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,max,1.5,mrmr,7,1.208399850437316,0.007350084139034152,1.0,0.0,debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,quantile_0.95,1.0,EXACT,7,1.0,0.05702620791271329,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.0,BEAM k=4,7,1.0,0.015864874934777617,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.0,greedy,7,1.0,0.004930540919303894,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.0,mrmr,8,1.0,0.009096832945942879,1.0,0.0,income;debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,quantile_0.95,1.05,EXACT,7,1.0,0.05566029204055667,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.05,BEAM k=4,7,1.0,0.014453500043600798,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.05,greedy,7,1.0,0.005032374989241362,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.05,mrmr,8,1.0,0.008712915936484933,1.0,0.0,income;debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,quantile_0.95,1.1,EXACT,7,1.0,0.054958167020231485,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.1,BEAM k=4,7,1.0,0.014578041154891253,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.1,greedy,7,1.0,0.0050637079402804375,0.0,0.0,income;debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.1,mrmr,8,1.0,0.009088374907150865,1.0,0.0,income;debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,quantile_0.95,1.3,EXACT,6,1.1262828253567354,0.053483250085264444,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.3,BEAM k=4,6,1.1262828253567354,0.015781500143930316,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.3,greedy,6,1.1262828253567354,0.0045787920244038105,0.0,0.0,debt_ratio;savings;income_copy;age;noise_a;noise_b
+loan,quantile_0.95,1.3,mrmr,7,1.1262828253567354,0.007956084096804261,1.0,0.0,debt_ratio;savings;income_copy;region_code;age;noise_a;noise_b
+loan,quantile_0.95,1.5,EXACT,5,1.3373669466918063,0.04324150015600026,0.0,0.0,debt_ratio;savings;age;noise_a;noise_b
+loan,quantile_0.95,1.5,BEAM k=4,5,1.3373669466918063,0.014926999807357788,0.0,0.0,debt_ratio;savings;age;noise_a;noise_b
+loan,quantile_0.95,1.5,greedy,5,1.3373669466918063,0.004644249798730016,0.0,0.0,debt_ratio;savings;age;noise_a;noise_b
+loan,quantile_0.95,1.5,mrmr,6,1.3933067147974472,0.008206041995435953,1.0,0.05593976810564083,debt_ratio;income_copy;region_code;age;noise_a;noise_b
+iris,max,1.0,EXACT,4,1.0,0.0010840839240700006,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.0,BEAM k=4,4,1.0,0.0020088329911231995,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.0,greedy,4,1.0,0.0008824160322546959,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.0,mrmr,4,1.0,0.00484575005248189,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.05,EXACT,4,1.0,0.0011170841753482819,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.05,BEAM k=4,4,1.0,0.0015751670580357313,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.05,greedy,4,1.0,0.0006464170292019844,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.05,mrmr,4,1.0,0.0048728748224675655,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.1,EXACT,4,1.0,0.0012547499500215054,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.1,BEAM k=4,4,1.0,0.0015399169642478228,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.1,greedy,4,1.0,0.0006405410822480917,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.1,mrmr,4,1.0,0.003988333977758884,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.3,EXACT,4,1.0,0.001055791974067688,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.3,BEAM k=4,4,1.0,0.0015899999998509884,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.3,greedy,4,1.0,0.0006438749842345715,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.3,mrmr,4,1.0,0.004046333953738213,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,max,1.5,EXACT,3,1.3162718355779468,0.0009588340763002634,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,max,1.5,BEAM k=4,3,1.3162718355779468,0.0017164999153465033,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,max,1.5,greedy,3,1.3162718355779468,0.000825291033834219,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,max,1.5,mrmr,4,1.0,0.004554708022624254,1.0,-0.3162718355779468,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.0,EXACT,4,1.0,0.0017790840938687325,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.0,BEAM k=4,4,1.0,0.00223249988630414,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.0,greedy,4,1.0,0.0009189578704535961,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.0,mrmr,4,1.0,0.004277166910469532,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.05,EXACT,4,1.0,0.0015733749605715275,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.05,BEAM k=4,4,1.0,0.002467874903231859,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.05,greedy,4,1.0,0.001131625147536397,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.05,mrmr,4,1.0,0.004739709198474884,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.1,EXACT,4,1.0,0.0019052079878747463,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.1,BEAM k=4,4,1.0,0.002711124951019883,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.1,greedy,4,1.0,0.0009934590198099613,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.1,mrmr,4,1.0,0.004153083078563213,0.0,0.0,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.3,EXACT,3,1.1543858979178465,0.0013166661374270916,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,quantile_0.95,1.3,BEAM k=4,3,1.1543858979178465,0.0025993329472839832,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,quantile_0.95,1.3,greedy,3,1.1543858979178465,0.0012587499804794788,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,quantile_0.95,1.3,mrmr,4,1.0,0.0043428330682218075,1.0,-0.15438589791784652,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+iris,quantile_0.95,1.5,EXACT,3,1.1543858979178465,0.001474957913160324,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,quantile_0.95,1.5,BEAM k=4,3,1.1543858979178465,0.0027089579962193966,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,quantile_0.95,1.5,greedy,3,1.1543858979178465,0.00098641705699265,0.0,0.0,sepal length (cm);sepal width (cm);petal width (cm)
+iris,quantile_0.95,1.5,mrmr,4,1.0,0.004219916881993413,1.0,-0.15438589791784652,sepal length (cm);sepal width (cm);petal length (cm);petal width (cm)
+wine,max,1.0,EXACT,13,1.0,3.0664199159946293,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.0,BEAM k=4,13,1.0,0.042745582992210984,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.0,greedy,13,1.0,0.012550416868180037,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.0,mrmr,13,1.0,0.019179541850462556,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.05,EXACT,13,1.0,3.006306333001703,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.05,BEAM k=4,13,1.0,0.04236970888450742,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.05,greedy,13,1.0,0.012259667040780187,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.05,mrmr,13,1.0,0.01873187511228025,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.1,EXACT,12,1.0840284673495186,3.0148217079695314,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.1,BEAM k=4,12,1.0840284673495186,0.04175008391030133,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.1,greedy,12,1.0840284673495186,0.01180320791900158,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.1,mrmr,13,1.0,0.019027457805350423,1.0,-0.08402846734951863,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.3,EXACT,9,1.2708431637537967,2.8331806249916553,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;flavanoids;nonflavanoid_phenols;color_intensity;hue;od280/od315_of_diluted_wines
+wine,max,1.3,BEAM k=4,9,1.2708431637537967,0.0407906249165535,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;flavanoids;nonflavanoid_phenols;color_intensity;hue;od280/od315_of_diluted_wines
+wine,max,1.3,greedy,11,1.269967049549607,0.012039000168442726,2.0,-0.0008761142041897596,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;od280/od315_of_diluted_wines;proline
+wine,max,1.3,mrmr,13,1.0,0.019585290923714638,4.0,-0.2708431637537967,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,max,1.5,EXACT,8,1.3955671040755473,2.3982797919306904,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;flavanoids;nonflavanoid_phenols;color_intensity;od280/od315_of_diluted_wines
+wine,max,1.5,BEAM k=4,8,1.3955671040755473,0.04174087499268353,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;flavanoids;nonflavanoid_phenols;color_intensity;od280/od315_of_diluted_wines
+wine,max,1.5,greedy,9,1.4158499760818706,0.011818249942734838,1.0,0.020282872006323283,alcohol;malic_acid;ash;alcalinity_of_ash;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;od280/od315_of_diluted_wines
+wine,max,1.5,mrmr,12,1.4767565045325648,0.018432874931022525,4.0,0.0811894004570175,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.0,EXACT,13,1.0,3.2798114579636604,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.0,BEAM k=4,13,1.0,0.05259458301588893,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.0,greedy,13,1.0,0.014514832990244031,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.0,mrmr,13,1.0,0.019415499875321984,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.05,EXACT,12,1.0282159039828809,3.260604666080326,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.05,BEAM k=4,12,1.0282159039828809,0.051420208998024464,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.05,greedy,12,1.0282159039828809,0.015336666954681277,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.05,mrmr,13,1.0,0.019896583165973425,1.0,-0.028215903982880874,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.1,EXACT,12,1.0282159039828809,3.2815462502185255,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.1,BEAM k=4,12,1.0282159039828809,0.06258545792661607,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.1,greedy,12,1.0282159039828809,0.015232333913445473,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.1,mrmr,13,1.0,0.020364125026389956,1.0,-0.028215903982880874,alcohol;malic_acid;ash;alcalinity_of_ash;magnesium;total_phenols;flavanoids;nonflavanoid_phenols;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.3,EXACT,8,1.2269604977055835,2.814635833958164,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;flavanoids;nonflavanoid_phenols;hue;od280/od315_of_diluted_wines
+wine,quantile_0.95,1.3,BEAM k=4,8,1.2269604977055835,0.052010250044986606,0.0,0.0,alcohol;malic_acid;ash;alcalinity_of_ash;flavanoids;nonflavanoid_phenols;hue;od280/od315_of_diluted_wines
+wine,quantile_0.95,1.3,greedy,10,1.1702749936136647,0.014925542054697871,2.0,-0.05668550409191875,alcohol;malic_acid;alcalinity_of_ash;magnesium;total_phenols;nonflavanoid_phenols;proanthocyanins;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.3,mrmr,10,1.279629259445808,0.017370207933709025,2.0,0.05266876174022461,alcohol;malic_acid;alcalinity_of_ash;magnesium;flavanoids;proanthocyanins;color_intensity;hue;od280/od315_of_diluted_wines;proline
+wine,quantile_0.95,1.5,EXACT,5,1.4326309949532934,0.6221026249695569,0.0,0.0,ash;total_phenols;nonflavanoid_phenols;color_intensity;hue
+wine,quantile_0.95,1.5,BEAM k=4,6,1.4019876462315446,0.05397574999369681,1.0,-0.030643348721748787,malic_acid;ash;alcalinity_of_ash;total_phenols;nonflavanoid_phenols;color_intensity
+wine,quantile_0.95,1.5,greedy,7,1.4377788590464078,0.015126124955713749,2.0,0.005147864093114407,alcohol;malic_acid;alcalinity_of_ash;magnesium;total_phenols;proanthocyanins;od280/od315_of_diluted_wines
+wine,quantile_0.95,1.5,mrmr,8,1.4368698025209967,0.015569291077554226,3.0,0.00423880756770334,alcohol;alcalinity_of_ash;magnesium;flavanoids;color_intensity;hue;od280/od315_of_diluted_wines;proline
+breast_cancer,max,1.0,BEAM k=4,30,1.0,6.26811333396472,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.0,greedy,30,1.0,1.6420158750843257,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.0,mrmr,30,1.0,0.906095959013328,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.05,BEAM k=4,28,1.033296232246257,5.8652405419852585,,,mean radius;mean texture;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.05,greedy,28,1.033296232246257,1.5811171249952167,,,mean radius;mean texture;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.05,mrmr,30,1.0,0.836652958067134,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.1,BEAM k=4,25,1.0958312007489073,5.723112541018054,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concave points;mean symmetry;mean fractal dimension;texture error;perimeter error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst texture;worst perimeter;worst area;worst smoothness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.1,greedy,26,1.0800918719806085,1.5288324998691678,,,mean radius;mean texture;mean area;mean smoothness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.1,mrmr,30,1.0,0.8348635411821306,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.3,BEAM k=4,14,1.2903101030823585,5.80700658285059,,,mean texture;mean perimeter;mean smoothness;mean concave points;mean symmetry;texture error;perimeter error;smoothness error;concavity error;fractal dimension error;worst radius;worst concavity;worst symmetry;worst fractal dimension
+breast_cancer,max,1.3,greedy,17,1.2432053703306043,1.5633036671206355,,,mean texture;mean area;mean smoothness;mean concave points;mean fractal dimension;texture error;perimeter error;smoothness error;concavity error;symmetry error;fractal dimension error;worst area;worst smoothness;worst compactness;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.3,mrmr,24,1.288753723621857,0.5817518329713494,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean concavity;mean concave points;radius error;texture error;perimeter error;area error;smoothness error;concavity error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,max,1.5,BEAM k=4,10,1.4914050046956544,6.01870479201898,,,mean texture;mean smoothness;mean concave points;texture error;perimeter error;smoothness error;fractal dimension error;worst radius;worst symmetry;worst fractal dimension
+breast_cancer,max,1.5,greedy,11,1.4929532159780488,1.5432128750253469,,,mean texture;mean area;mean smoothness;mean concave points;mean fractal dimension;texture error;perimeter error;concavity error;worst area;worst symmetry;worst fractal dimension
+breast_cancer,max,1.5,mrmr,20,1.4501629500814712,0.405980457784608,,,mean radius;mean texture;mean perimeter;mean area;mean concavity;mean concave points;texture error;area error;smoothness error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.0,BEAM k=4,28,1.0,5.839357249904424,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;smoothness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.0,greedy,29,1.0,1.5859870831482112,,,mean radius;mean texture;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.0,mrmr,30,1.0,0.8407465829513967,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean compactness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;area error;smoothness error;compactness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.05,BEAM k=4,23,1.0474280277142234,6.079281292157248,,,mean radius;mean texture;mean perimeter;mean smoothness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;smoothness error;compactness error;concave points error;symmetry error;worst radius;worst texture;worst perimeter;worst smoothness;worst compactness;worst concavity;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.05,greedy,23,1.0495170531813012,2.0333336670883,,,mean radius;mean texture;mean area;mean smoothness;mean concavity;mean concave points;mean symmetry;mean fractal dimension;radius error;texture error;perimeter error;smoothness error;compactness error;concave points error;symmetry error;worst radius;worst texture;worst perimeter;worst smoothness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.05,mrmr,27,1.0495768970566959,0.7156147500500083,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean concavity;mean concave points;mean symmetry;radius error;texture error;perimeter error;area error;smoothness error;concavity error;concave points error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.1,BEAM k=4,16,1.0991973829957031,6.468540916917846,,,mean texture;mean perimeter;mean compactness;mean symmetry;mean fractal dimension;texture error;perimeter error;smoothness error;compactness error;concave points error;worst radius;worst perimeter;worst smoothness;worst concavity;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.1,greedy,17,1.099498753958207,1.741371083073318,,,mean radius;mean smoothness;mean concavity;mean symmetry;mean fractal dimension;texture error;perimeter error;smoothness error;compactness error;concave points error;worst radius;worst texture;worst perimeter;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.1,mrmr,25,1.0846223955821568,0.6200945000164211,,,mean radius;mean texture;mean perimeter;mean area;mean smoothness;mean concavity;mean concave points;radius error;texture error;perimeter error;area error;smoothness error;concavity error;symmetry error;fractal dimension error;worst radius;worst texture;worst perimeter;worst area;worst smoothness;worst compactness;worst concavity;worst concave points;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.3,BEAM k=4,9,1.2948179589764945,6.281730042072013,,,mean radius;mean texture;radius error;compactness error;worst radius;worst smoothness;worst concavity;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.3,greedy,10,1.230304981627043,1.8121488748583943,,,mean radius;mean smoothness;perimeter error;smoothness error;concave points error;worst texture;worst perimeter;worst concavity;worst symmetry;worst fractal dimension
+breast_cancer,quantile_0.95,1.3,mrmr,14,1.2387696415594818,0.22126420913264155,,,mean texture;mean perimeter;mean concave points;texture error;area error;symmetry error;fractal dimension error;worst radius;worst perimeter;worst area;worst smoothness;worst concavity;worst concave points;worst symmetry
+breast_cancer,quantile_0.95,1.5,BEAM k=4,6,1.437907674228927,6.626871667103842,,,mean radius;mean texture;mean compactness;concave points error;worst smoothness;worst symmetry
+breast_cancer,quantile_0.95,1.5,greedy,6,1.4929799477571881,1.5373894160147756,,,mean radius;mean smoothness;concave points error;worst texture;worst concavity;worst symmetry
+breast_cancer,quantile_0.95,1.5,mrmr,11,1.3774783804489883,0.15151979215443134,,,mean texture;mean concave points;texture error;area error;symmetry error;fractal dimension error;worst radius;worst perimeter;worst area;worst smoothness;worst concave points
+size_demo,max,1.0,EXACT,1,1.0,5.870894528925419e-05,0.0,0.0,f1
+size_demo,max,1.0,BEAM k=4,1,1.0,0.0001396669540554285,0.0,0.0,f1
+size_demo,max,1.0,greedy,1,1.0,7.429090328514576e-05,0.0,0.0,f1
+size_demo,max,1.0,mrmr,1,1.0,0.23689662502147257,0.0,0.0,f1
+size_demo,max,1.05,EXACT,1,1.0,5.504186265170574e-05,0.0,0.0,f1
+size_demo,max,1.05,BEAM k=4,1,1.0,0.00017424998804926872,0.0,0.0,f1
+size_demo,max,1.05,greedy,1,1.0,7.745879702270031e-05,0.0,0.0,f1
+size_demo,max,1.05,mrmr,1,1.0,0.10630366578698158,0.0,0.0,f1
+size_demo,max,1.1,EXACT,1,1.0,4.779198206961155e-05,0.0,0.0,f1
+size_demo,max,1.1,BEAM k=4,1,1.0,0.00013999990187585354,0.0,0.0,f1
+size_demo,max,1.1,greedy,1,1.0,7.508299313485622e-05,0.0,0.0,f1
+size_demo,max,1.1,mrmr,1,1.0,0.004643250023946166,0.0,0.0,f1
+size_demo,max,1.3,EXACT,1,1.0,4.712492227554321e-05,0.0,0.0,f1
+size_demo,max,1.3,BEAM k=4,1,1.0,0.00013670790940523148,0.0,0.0,f1
+size_demo,max,1.3,greedy,1,1.0,7.533305324614048e-05,0.0,0.0,f1
+size_demo,max,1.3,mrmr,1,1.0,0.0021867090836167336,0.0,0.0,f1
+size_demo,max,1.5,EXACT,1,1.0,4.2582862079143524e-05,0.0,0.0,f1
+size_demo,max,1.5,BEAM k=4,1,1.0,0.00012637488543987274,0.0,0.0,f1
+size_demo,max,1.5,greedy,1,1.0,7.350021041929722e-05,0.0,0.0,f1
+size_demo,max,1.5,mrmr,1,1.0,0.002533666091039777,0.0,0.0,f1
+size_demo,quantile_0.95,1.0,EXACT,1,1.0,0.00019704201258718967,0.0,0.0,f1
+size_demo,quantile_0.95,1.0,BEAM k=4,1,1.0,0.00043833302333950996,0.0,0.0,f1
+size_demo,quantile_0.95,1.0,greedy,1,1.0,0.00024649989791214466,0.0,0.0,f1
+size_demo,quantile_0.95,1.0,mrmr,1,1.0,0.002177832880988717,0.0,0.0,f1
+size_demo,quantile_0.95,1.05,EXACT,1,1.0,0.00013483292423188686,0.0,0.0,f1
+size_demo,quantile_0.95,1.05,BEAM k=4,1,1.0,0.0004163340199738741,0.0,0.0,f1
+size_demo,quantile_0.95,1.05,greedy,1,1.0,0.0002649580128490925,0.0,0.0,f1
+size_demo,quantile_0.95,1.05,mrmr,1,1.0,0.002177041955292225,0.0,0.0,f1
+size_demo,quantile_0.95,1.1,EXACT,1,1.0,0.00014625000767409801,0.0,0.0,f1
+size_demo,quantile_0.95,1.1,BEAM k=4,1,1.0,0.0004335001576691866,0.0,0.0,f1
+size_demo,quantile_0.95,1.1,greedy,1,1.0,0.0002507499884814024,0.0,0.0,f1
+size_demo,quantile_0.95,1.1,mrmr,1,1.0,0.002440250013023615,0.0,0.0,f1
+size_demo,quantile_0.95,1.3,EXACT,1,1.0,0.00013566692359745502,0.0,0.0,f1
+size_demo,quantile_0.95,1.3,BEAM k=4,1,1.0,0.00041620805859565735,0.0,0.0,f1
+size_demo,quantile_0.95,1.3,greedy,1,1.0,0.0002441669348627329,0.0,0.0,f1
+size_demo,quantile_0.95,1.3,mrmr,1,1.0,0.0024814580101519823,0.0,0.0,f1
+size_demo,quantile_0.95,1.5,EXACT,1,1.0,0.00014295801520347595,0.0,0.0,f1
+size_demo,quantile_0.95,1.5,BEAM k=4,1,1.0,0.00043291691690683365,0.0,0.0,f1
+size_demo,quantile_0.95,1.5,greedy,1,1.0,0.00024345796555280685,0.0,0.0,f1
+size_demo,quantile_0.95,1.5,mrmr,1,1.0,0.0023848749697208405,0.0,0.0,f1

@@ -1,0 +1,40 @@
+seed: 0
+standardize: true
+
+aggregations:
+  - max
+  - quantile: 0.95
+
+tolerances: [1.00, 1.05, 1.10, 1.30, 1.50]
+budgets: null        # null = 1..d
+
+beam_widths: [1, 2, 4, 8]
+
+datasets:
+  - {name: loan, loader: make_loan_toy, args: {n: 160}}
+  - {name: iris, loader: load_iris}
+  - {name: wine, loader: load_wine}
+  - {name: breast_cancer, loader: load_breast_cancer}
+  # tiny reference instance whose exact-size EXACT (=m) frontier rises then
+  # falls (cumulative <= m stays flat) -- demonstrates the two curves differ
+  - {name: size_demo, loader: make_exact_size_nonmonotone}
+
+baselines: [mrmr]
+
+exact_max_d: 18      # refuse brute force above this
+
+stress:
+  n_instances: 300
+  n: 45
+  d: 10
+  ell: 1.10
+
+planted_recovery:
+  ds: [8, 12, 16]
+  m_informatives: [2, 3, 4]
+  noises: [0.0, 0.05, 0.15]
+  n: 120
+
+runtime:
+  ns: [40, 80, 160]
+  ds: [6, 10, 16]

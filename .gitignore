@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+*.log
+*.bak
+
+# Private or non-redistributable research material
+notes/
+papers/
+draft/
+archive/
+formulation/
+

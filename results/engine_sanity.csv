@@ -1,0 +1,19 @@
+check,result,detail
+rho(F)==1 (loan),pass,rho(F)=1.000000
+rho(F)==1 (iris),pass,rho(F)=1.000000
+rho(F)==1 (wine),pass,rho(F)=1.000000
+rho(F)==1 (breast_cancer),pass,rho(F)=1.000000
+rho(F)==1 (size_demo),pass,rho(F)=1.000000
+A: gap on f2 is 0 for all pairs,pass,
+A: dropping f2 leaves rho unchanged,pass,
+A: smallest preserving set is {f1},pass,
+"B: {f1,f2,f3} preserved (rho=1)",pass,
+"B: {f1,f2} broken (rho=2/sqrt(3))",pass,
+B: {f1} restored (rho=1),pass,
+C: rho([2])=1.010,pass,
+C: rho([0])=1.031,pass,
+C: rho([1])=1.031,pass,
+"C: rho([0, 1])=1.000",pass,
+"C: rho([0, 2])=1.010",pass,
+"C: rho([1, 2])=1.010",pass,
+"C: unique size-2 optimum is {f1,f2}",pass,

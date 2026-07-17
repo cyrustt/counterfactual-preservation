@@ -2,7 +2,7 @@
 
 A quantitative research toolkit for reducing the number of named features used to retrieve a counterfactual explanation while controlling degradation relative to the true full-space counterfactual.
 
-Research collaboration: **Bern, Tsui, and Pei — Duke University**.
+Research collaboration: **Cyrus Tsui and Pei — Duke University**.
 
 ## Research question
 
@@ -57,11 +57,8 @@ These results support the implementation and empirical claims; BEAM remains a he
 acp/              Core engine, algorithms, baselines, metrics, and CLI
 configs/          Reproducible experiment configuration
 tests/            Unit and regression tests
-results/          Tabular experiment outputs
-figures/          Main result figures
-reports/          Narrative experiment summary
-frontier_study/   Controlled study of feature-reduction frontiers
-tails_study/      Heavy-tailed and aggregation-sensitivity experiments
+results/          Headline comparison, sanity, and runtime tables
+figures/          Selected diagnostic and performance figures
 ```
 
 ## Installation
@@ -86,7 +83,7 @@ python -m acp.cli compare --dataset loan --agg quantile --ell 1.1 --k 4
 python -m acp.cli frontier --dataset wine --agg quantile
 ```
 
-The full narrative and per-dataset tables are in [`reports/summary.md`](reports/summary.md).
+The checked-in result tables cover engine sanity, method comparison, and runtime behavior. The selected figures highlight the quality-cost tradeoff, non-monotonicity, runtime scaling, and the distribution of per-query preservation ratios.
 
 ## Interpretation boundaries
 
@@ -97,6 +94,6 @@ The full narrative and per-dataset tables are in [`reports/summary.md`](reports/
 
 ## Publication status
 
-This repository contains the reproducible software and empirical artifacts. Draft papers, meeting notes, internal instructions, and third-party reference PDFs are intentionally excluded.
+This repository contains the reproducible software and a focused snapshot of the empirical artifacts. Draft papers, meeting notes, internal instructions, generated figure families, and third-party reference PDFs are intentionally excluded.
 
 No reuse license has been selected yet. Copyright remains with the authors.
