@@ -35,7 +35,7 @@ The toolkit compares:
 - **greedy** — beam width one, used as an ablation
 - **mRMR** — a redundancy-aware feature-selection baseline
 
-## Evidence snapshot
+## Validation snapshot
 
 The checked experiment artifacts report:
 
@@ -45,11 +45,17 @@ The checked experiment artifacts report:
 - Mean BEAM size gap versus EXACT: 0.025 across 40 low-dimensional experiment settings
 - 93 automated tests passed in a clean Python 3.12 verification environment
 
-These results support the implementation and empirical claims; BEAM remains a heuristic and a failure to find a subset is not a proof of nonexistence unless exhaustive search was used.
+These checks support the implementation and empirical claims; BEAM remains a heuristic and a failure to find a subset is not a proof of nonexistence unless exhaustive search was used.
 
-![Quality versus computational cost](figures/quality_vs_cost.png)
+## Representative results
 
-![Observed non-monotonicity](figures/nonmonotonicity_trace.png)
+The preservation frontier below shows the best full-space counterfactual preservation ratio attainable at each retained-feature budget on the breast-cancer dataset. Lower is better; `rho = 1` means the retrieved counterfactual is as close as the original full-feature counterfactual. The frontier makes the main research object visible and shows BEAM closely tracking the best observed solutions.
+
+![Counterfactual preservation frontier on the breast-cancer dataset](figures/frontier_breast_cancer_max_exact.png)
+
+The second figure translates that frontier into the practical decision: how many named features are needed as the allowed degradation `ell` is relaxed. It compares BEAM with greedy elimination and mRMR under worst-case and 95th-percentile aggregation.
+
+![Retained subset size versus preservation tolerance on the breast-cancer dataset](figures/size_vs_tolerance_breast_cancer.png)
 
 ## Repository map
 
@@ -83,7 +89,7 @@ python -m acp.cli compare --dataset loan --agg quantile --ell 1.1 --k 4
 python -m acp.cli frontier --dataset wine --agg quantile
 ```
 
-The checked-in result tables cover engine sanity, method comparison, and runtime behavior. The selected figures highlight the quality-cost tradeoff, non-monotonicity, runtime scaling, and the distribution of per-query preservation ratios.
+The checked-in result tables cover engine sanity, method comparison, and runtime behavior. Additional figures provide diagnostics for non-monotonicity, runtime scaling, and the distribution of per-query preservation ratios.
 
 ## Interpretation boundaries
 
